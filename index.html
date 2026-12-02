@@ -5,326 +5,370 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kishinev Engracial | Portfolio</title>
+<title>Kishinev Engracial | Personal Portfolio</title>
 
 <style>
+
+/* GENERAL SETTINGS */
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 :root {
-  --royal-purple: #7851a9;
-  --light-purple: #d8b4fe;
-  --dark: #40372f;
-  --white: #ffffff;
-  --light: #f5f0e9;
-  --brown: #7851a9;
-  --beige: #e8d9c5;
+    --royal-purple: #7851a9;
+    --light-purple: #d8b4fe;
+    --dark: #40372f;
+    --white: #ffffff;
+    --light: #f5f0e9;
+    --beige: #e8d9c5;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #faf9f6;
-  color: var(--dark);
-  line-height: 1.7;
+    font-family: Arial, sans-serif;
+    background: #faf9f6;
+    color: var(--dark);
+    line-height: 1.7;
 }
 
 a {
-  text-decoration: none;
-  color: inherit;
+    text-decoration: none;
+    color: inherit;
 }
 
 /* NAVIGATION */
 header {
-  background: var(--royal-purple);
-  color: white;
-  padding: 18px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+    background: var(--royal-purple);
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .logo {
-  font-size: 21px;
-  font-weight: bold;
-  color: white;
+    font-size: 21px;
+    font-weight: bold;
+    color: white;
 }
 
 nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
 }
 
 nav a {
-  font-size: 13px;
-  font-weight: bold;
-  color: white;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
 }
 
 nav a:hover {
-  color: var(--light-purple);
+    color: var(--light-purple);
 }
 
 /* SECTIONS */
 section {
-  padding: 80px 10%;
-  scroll-margin-top: 75px;
+    padding: 80px 10%;
+    scroll-margin-top: 90px;
 }
 
 .section-title {
-  text-align: center;
-  margin-bottom: 40px;
+    text-align: center;
+    margin-bottom: 40px;
 }
 
 .section-title h2 {
-  font-size: 32px;
-  color: var(--royal-purple);
+    font-size: 32px;
+    color: var(--royal-purple);
 }
 
 .section-title p {
-  color: #7851a9;
+    color: #7851a9;
 }
 
 /* HOME */
 .home {
-  min-height: 85vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: linear-gradient(120deg, #f5f0e9, #e8d9f5);
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(
+        120deg,
+        #f5f0e9,
+        #e8d9f5
+    );
 }
 
 .home-content {
-  max-width: 750px;
+    max-width: 750px;
+    width: 100%;
 }
 
 /* PROFILE PICTURE */
 .profile-picture {
-  margin: 0 auto 25px;
-  text-align: center;
+    margin: 0 auto 25px;
+    text-align: center;
 }
 
 .profile-picture img {
-  width: 190px;
-  height: 190px;
-  object-fit: cover;
-  border-radius: 25px;
-  border: 5px solid white;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
 }
 
+/* HOME TEXT */
 .home h3 {
-  color: var(--royal-purple);
-  font-size: 20px;
+    color: var(--royal-purple);
+    font-size: 20px;
 }
 
 .home h1 {
-  font-size: 55px;
-  margin: 15px 0;
-  line-height: 1.2;
+    font-size: 55px;
+    margin: 15px 0;
+    line-height: 1.2;
 }
 
 .home h1 span {
-  color: var(--royal-purple);
+    color: var(--royal-purple);
 }
 
 .home p {
-  color: var(--dark);
-  margin-bottom: 25px;
+    color: var(--dark);
+    margin: 20px 0 25px;
 }
 
+/* BUTTON */
 .btn {
-  display: inline-block;
-  background: var(--royal-purple);
-  color: white;
-  padding: 12px 25px;
-  border-radius: 8px;
-  font-weight: bold;
-  transition: 0.3s;
+    display: inline-block;
+    background: var(--royal-purple);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .btn:hover {
-  background: #5c3788;
-  transform: translateY(-3px);
+    background: #5c3788;
+    transform: translateY(-3px);
 }
 
 /* ABOUT */
 .about {
-  background: white;
+    background: white;
 }
 
 .about-content {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
-  background: var(--light);
-  padding: 35px;
-  border-radius: 18px;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    background: var(--light);
+    padding: 35px;
+    border-radius: 18px;
 }
 
 /* EDUCATION */
 .education-card {
-  max-width: 700px;
-  margin: auto;
-  background: white;
-  padding: 30px;
-  border-radius: 15px;
-  border-left: 5px solid var(--royal-purple);
-  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid var(--royal-purple);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
 .education-card h3 {
-  color: var(--royal-purple);
+    color: var(--royal-purple);
 }
 
 /* SKILLS */
 .skills {
-  background: white;
+    background: white;
 }
 
 .skills-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(190px, 1fr)
+    );
+    gap: 20px;
 }
 
 .skill-card {
-  background: var(--light);
-  padding: 25px;
-  text-align: center;
-  border-radius: 15px;
-  transition: 0.3s;
+    background: var(--light);
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    transition: 0.3s;
 }
 
 .skill-card:hover {
-  transform: translateY(-5px);
-  background: var(--beige);
+    transform: translateY(-5px);
+    background: var(--beige);
 }
 
 .skill-card h3 {
-  color: var(--royal-purple);
+    color: var(--royal-purple);
 }
 
 /* WORK EXPERIENCE */
 .experience-card {
-  max-width: 800px;
-  margin: auto;
-  background: white;
-  padding: 30px;
-  border-radius: 15px;
-  border-left: 5px solid var(--royal-purple);
-  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid var(--royal-purple);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
 .experience-card h3 {
-  color: var(--royal-purple);
+    color: var(--royal-purple);
 }
 
 .date {
-  color: #a18465;
-  font-size: 14px;
-  font-weight: bold;
-  margin-bottom: 10px;
+    color: #7851a9;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 
 /* HOBBIES */
 .interests {
-  background: white;
+    background: white;
 }
 
 .interests-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
 }
 
 .interest {
-  background: var(--royal-purple);
-  padding: 15px 25px;
-  border-radius: 30px;
-  color: white;
-  font-weight: bold;
+    background: var(--royal-purple);
+    padding: 15px 25px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
 }
 
 /* CONTACT */
 .contact {
-  background: var(--light);
-  text-align: center;
+    background: var(--light);
+    text-align: center;
 }
 
 .contact-box {
-  background: white;
-  max-width: 600px;
-  margin: auto;
-  padding: 35px;
-  border-radius: 18px;
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 18px;
 }
 
 .contact-box p {
-  margin: 12px 0;
+    margin: 12px 0;
 }
 
 .contact-box a {
-  color: var(--royal-purple);
-  font-weight: bold;
+    color: var(--royal-purple);
+    font-weight: bold;
 }
 
 /* FOOTER */
 footer {
-  background: var(--royal-purple);
-  color: white;
-  text-align: center;
-  padding: 22px;
-  font-size: 14px;
+    background: var(--royal-purple);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
 }
 
 /* MOBILE RESPONSIVE */
 @media (max-width: 768px) {
-  header {
-    flex-direction: column;
-    gap: 12px;
-    padding: 15px 5%;
-  }
 
-  nav {
-    justify-content: center;
-    gap: 12px;
-  }
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 5%;
+    }
 
-  nav a {
-    font-size: 11px;
-  }
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
 
-  section {
-    padding: 60px 6%;
-  }
+    nav a {
+        font-size: 11px;
+    }
 
-  .home h1 {
-    font-size: 38px;
-  }
+    section {
+        padding: 60px 6%;
+    }
 
-  .home h3 {
-    font-size: 16px;
-  }
+    .home {
+        min-height: 80vh;
+    }
 
-  .profile-picture img {
-    width: 155px;
-    height: 155px;
-  }
+    .home h1 {
+        font-size: 38px;
+    }
 
-  .section-title h2 {
-    font-size: 27px;
-  }
+    .home h3 {
+        font-size: 16px;
+    }
+
+    .profile-picture img {
+        width: 155px;
+        height: 155px;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .about-content,
+    .contact-box {
+        padding: 25px 20px;
+    }
 }
+
+/* SMALL MOBILE SCREENS */
+@media (max-width: 400px) {
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .profile-picture img {
+        width: 140px;
+        height: 140px;
+    }
+}
+
 </style>
 </head>
 
@@ -332,208 +376,225 @@ footer {
 
 <!-- NAVIGATION -->
 <header>
-  <div class="logo">KISHINEV.</div>
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#interests">Hobbies</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <div class="logo">KISHINEV.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#interests">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
 </header>
 
 <!-- HOME -->
 <section class="home" id="home">
-  <div class="home-content">
 
-    <!-- PROFILE PICTURE -->
-    <div class="profile-picture">
-    <img src="profile.jpg" alt="Kishinev Engracial Profile Picture">
-</div>
+    <div class="home-content">
+
+        <!-- ONE PROFILE PICTURE ONLY -->
+        <div class="profile-picture">
+            <img
+                src="profile.jpg"
+                alt="Kishinev Engracial Profile Picture"
+            >
+        </div>
+
+        <h3>WELCOME TO MY PERSONAL PORTFOLIO</h3>
+
+        <h1>
+            I'm <span>Kishinev Engracial</span>
+        </h1>
+
+        <p>
+            A second-year BSMX student at Cebu Technological University.
+            I am someone who enjoys learning new things, exploring
+            opportunities, and gaining valuable experiences in life.
+        </p>
+
+        <a href="#about" class="btn">Discover More</a>
+
     </div>
 
-    <h3>WELCOME TO MY PERSONAL PORTFOLIO</h3>
-
-    <h1>I'm <span>Kishinev Engracial</span></h1>
-
-    <p>
-      A second-year BSMX student at Cebu Technological University.
-      I am someone who enjoys learning new things, exploring
-      opportunities, and gaining valuable experiences in life.
-    </p>
-
-    <a href="#about" class="btn">Discover More</a>
-
-  </div>
 </section>
 
 <!-- ABOUT -->
 <section class="about" id="about">
 
-  <div class="section-title">
-    <h2>About Me</h2>
-    <p>Get to know me better</p>
-  </div>
+    <div class="section-title">
+        <h2>About Me</h2>
+        <p>Get to know me better</p>
+    </div>
 
-  <div class="about-content">
-    <p>
-      My name is <strong>Kishinev Engracial</strong>,
-      currently a second-year BSMX student at
-      Cebu Technological University.
-    </p>
+    <div class="about-content">
 
-    <br>
+        <p>
+            My name is <strong>Kishinev Engracial</strong>,
+            currently a second-year BSMX student at
+            Cebu Technological University.
+        </p>
 
-    <p>
-      I consider myself a responsible and motivated individual
-      who enjoys discovering new experiences and learning
-      different things. I value teamwork, communication,
-      personal growth, and continuous improvement.
-    </p>
-  </div>
+        <br>
+
+        <p>
+            I consider myself a responsible and motivated individual
+            who enjoys discovering new experiences and learning
+            different things. I value teamwork, communication,
+            personal growth, and continuous improvement.
+        </p>
+
+    </div>
 
 </section>
 
 <!-- EDUCATION -->
 <section id="education">
 
-  <div class="section-title">
-    <h2>Educational Background</h2>
-    <p>My academic journey</p>
-  </div>
+    <div class="section-title">
+        <h2>Educational Background</h2>
+        <p>My academic journey</p>
+    </div>
 
-  <div class="education-card">
-    <h3>Cebu Technological University</h3>
-    <p><strong>Course:</strong> BSMX</p>
-    <p><strong>Year Level:</strong> 2nd Year</p>
-    <p><strong>Status:</strong> Currently Studying</p>
-  </div>
+    <div class="education-card">
+
+        <h3>Cebu Technological University</h3>
+        <p><strong>Course:</strong> BSMX</p>
+        <p><strong>Year Level:</strong> 2nd Year</p>
+        <p><strong>Status:</strong> Currently Studying</p>
+
+    </div>
 
 </section>
 
 <!-- SKILLS -->
 <section class="skills" id="skills">
 
-  <div class="section-title">
-    <h2>My Skills</h2>
-    <p>Personal and professional abilities</p>
-  </div>
-
-  <div class="skills-container">
-
-    <div class="skill-card">
-      <h3>Communication</h3>
-      <p>Sharing ideas and interacting with others.</p>
+    <div class="section-title">
+        <h2>My Skills</h2>
+        <p>Personal and professional abilities</p>
     </div>
 
-    <div class="skill-card">
-      <h3>Teamwork</h3>
-      <p>Working cooperatively with different people.</p>
-    </div>
+    <div class="skills-container">
 
-    <div class="skill-card">
-      <h3>Time Management</h3>
-      <p>Organizing tasks and responsibilities.</p>
-    </div>
+        <div class="skill-card">
+            <h3>Communication</h3>
+            <p>Sharing ideas and interacting with others.</p>
+        </div>
 
-    <div class="skill-card">
-      <h3>Adaptability</h3>
-      <p>Adjusting to new situations and challenges.</p>
-    </div>
+        <div class="skill-card">
+            <h3>Teamwork</h3>
+            <p>Working cooperatively with different people.</p>
+        </div>
 
-    <div class="skill-card">
-      <h3>Customer Service</h3>
-      <p>Providing friendly and respectful assistance.</p>
-    </div>
+        <div class="skill-card">
+            <h3>Time Management</h3>
+            <p>Organizing tasks and responsibilities.</p>
+        </div>
 
-    <div class="skill-card">
-      <h3>Responsibility</h3>
-      <p>Being dependable and completing assigned tasks.</p>
-    </div>
+        <div class="skill-card">
+            <h3>Adaptability</h3>
+            <p>Adjusting to new situations and challenges.</p>
+        </div>
 
-  </div>
+        <div class="skill-card">
+            <h3>Customer Service</h3>
+            <p>Providing friendly and respectful assistance.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Responsibility</h3>
+            <p>Being dependable and completing assigned tasks.</p>
+        </div>
+
+    </div>
 
 </section>
 
 <!-- WORK EXPERIENCE -->
 <section id="experience">
 
-  <div class="section-title">
-    <h2>Work Experience</h2>
-    <p>My current employment</p>
-  </div>
+    <div class="section-title">
+        <h2>Work Experience</h2>
+        <p>My current employment</p>
+    </div>
 
-  <div class="experience-card">
+    <div class="experience-card">
 
-    <h3>McDonald's</h3>
+        <h3>McDonald's</h3>
 
-    <p class="date">Currently Working</p>
+        <p class="date">Currently Working</p>
 
-    <p>
-      Currently employed at McDonald's, gaining valuable
-      workplace experience and developing professional
-      skills such as teamwork, communication, customer
-      service, time management, and responsibility.
-    </p>
+        <p>
+            Currently employed at McDonald's, gaining valuable
+            workplace experience and developing professional
+            skills such as teamwork, communication, customer
+            service, time management, and responsibility.
+        </p>
 
-  </div>
+    </div>
 
 </section>
 
 <!-- HOBBIES -->
 <section class="interests" id="interests">
 
-  <div class="section-title">
-    <h2>Hobbies & Interests</h2>
-    <p>Things I enjoy doing in my free time</p>
-  </div>
+    <div class="section-title">
+        <h2>Hobbies & Interests</h2>
+        <p>Things I enjoy doing in my free time</p>
+    </div>
 
-  <div class="interests-container">
+    <div class="interests-container">
 
-    <div class="interest">Watching Movies</div>
-    <div class="interest">Doing Household Chores</div>
-    <div class="interest">Listening to Music</div>
-    <div class="interest">Exploring New Things</div>
-    <div class="interest">Adventures</div>
+        <div class="interest">Watching Movies</div>
+        <div class="interest">Doing Household Chores</div>
+        <div class="interest">Listening to Music</div>
+        <div class="interest">Exploring New Things</div>
+        <div class="interest">Adventures</div>
 
-  </div>
+    </div>
 
 </section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
 
-  <div class="section-title">
-    <h2>Contact Me</h2>
-    <p>Feel free to get in touch</p>
-  </div>
+    <div class="section-title">
+        <h2>Contact Me</h2>
+        <p>Feel free to get in touch</p>
+    </div>
 
-  <div class="contact-box">
+    <div class="contact-box">
 
-    <p><strong>Name:</strong> Kishinev Engracial</p>
+        <p>
+            <strong>Name:</strong> Kishinev Engracial
+        </p>
 
-    <p>
-      <strong>Email:</strong>
-      <a href="mailto:engracialkishinev@gmail.com">
-        engracialkishinev@gmail.com
-      </a>
-    </p>
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:engracialkishinev@gmail.com">
+                engracialkishinev@gmail.com
+            </a>
+        </p>
 
-    <p>
-      Thank you for visiting my personal portfolio!
-    </p>
+        <p>
+            Thank you for visiting my personal portfolio!
+        </p>
 
-  </div>
+    </div>
 
 </section>
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2026 Kishinev Engracial | Personal Portfolio</p>
-  <p>Designed with simplicity and professionalism.</p>
+
+    <p>© 2026 Kishinev Engracial | Personal Portfolio</p>
+
+    <p>Designed with simplicity and professionalism.</p>
+
 </footer>
 
 </body>

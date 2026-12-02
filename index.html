@@ -16,11 +16,13 @@
 }
 
 :root {
-  --royal purple: #7851a9;
-  --light purple: #d8b4fe;
+  --royal-purple: #7851a9;
+  --light-purple: #d8b4fe;
   --dark: #40372f;
   --white: #ffffff;
   --light: #f5f0e9;
+  --brown: #7851a9;
+  --beige: #e8d9c5;
 }
 
 body {
@@ -37,7 +39,8 @@ a {
 
 /* NAVIGATION */
 header {
-  background: royal purple;
+  background: var(--royal-purple);
+  color: white;
   padding: 18px 8%;
   display: flex;
   justify-content: space-between;
@@ -45,13 +48,12 @@ header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
 }
 
 .logo {
   font-size: 21px;
   font-weight: bold;
-  color: var(--royal purple);
+  color: white;
 }
 
 nav {
@@ -63,10 +65,11 @@ nav {
 nav a {
   font-size: 13px;
   font-weight: bold;
+  color: white;
 }
 
 nav a:hover {
-  color: #b49a7d;
+  color: var(--light-purple);
 }
 
 /* SECTIONS */
@@ -82,7 +85,7 @@ section {
 
 .section-title h2 {
   font-size: 32px;
-  color: var(--royal purple);
+  color: var(--royal-purple);
 }
 
 .section-title p {
@@ -91,20 +94,35 @@ section {
 
 /* HOME */
 .home {
-  min-height: 75vh;
+  min-height: 85vh;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: linear-gradient(120deg, #7851a9, royal purple);
+  background: linear-gradient(120deg, #f5f0e9, #e8d9f5);
 }
 
 .home-content {
   max-width: 750px;
 }
 
+/* PROFILE PICTURE */
+.profile-picture {
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.profile-picture img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 5px solid white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
 .home h3 {
-  color: var(--royal purple);
+  color: var(--royal-purple);
   font-size: 20px;
 }
 
@@ -115,17 +133,17 @@ section {
 }
 
 .home h1 span {
-  color: #7851a9;
+  color: var(--royal-purple);
 }
 
 .home p {
-  color: #7851a9;
+  color: var(--dark);
   margin-bottom: 25px;
 }
 
 .btn {
   display: inline-block;
-  background: var(--brown);
+  background: var(--royal-purple);
   color: white;
   padding: 12px 25px;
   border-radius: 8px;
@@ -134,7 +152,7 @@ section {
 }
 
 .btn:hover {
-  background: #d8b4fe;
+  background: #5c3788;
   transform: translateY(-3px);
 }
 
@@ -159,12 +177,12 @@ section {
   background: white;
   padding: 30px;
   border-radius: 15px;
-  border-left: 5px solid #c8b49e;
+  border-left: 5px solid var(--royal-purple);
   box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
 .education-card h3 {
-  color: var(--brown);
+  color: var(--royal-purple);
 }
 
 /* SKILLS */
@@ -192,7 +210,7 @@ section {
 }
 
 .skill-card h3 {
-  color: var(--brown);
+  color: var(--royal-purple);
 }
 
 /* WORK EXPERIENCE */
@@ -202,12 +220,12 @@ section {
   background: white;
   padding: 30px;
   border-radius: 15px;
-  border-left: 5px solid #c8b49e;
+  border-left: 5px solid var(--royal-purple);
   box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
 .experience-card h3 {
-  color: var(--brown);
+  color: var(--royal-purple);
 }
 
 .date {
@@ -230,10 +248,10 @@ section {
 }
 
 .interest {
-  background: var(--royal purple);
+  background: var(--royal-purple);
   padding: 15px 25px;
   border-radius: 30px;
-  color: var(--brown);
+  color: white;
   font-weight: bold;
 }
 
@@ -244,7 +262,7 @@ section {
 }
 
 .contact-box {
-  background: royal purple;
+  background: white;
   max-width: 600px;
   margin: auto;
   padding: 35px;
@@ -256,13 +274,13 @@ section {
 }
 
 .contact-box a {
-  color: var(--brown);
+  color: var(--royal-purple);
   font-weight: bold;
 }
 
 /* FOOTER */
 footer {
-  background: var(--royal purple);
+  background: var(--royal-purple);
   color: white;
   text-align: center;
   padding: 22px;
@@ -294,6 +312,15 @@ footer {
     font-size: 38px;
   }
 
+  .home h3 {
+    font-size: 16px;
+  }
+
+  .profile-picture img {
+    width: 155px;
+    height: 155px;
+  }
+
   .section-title h2 {
     font-size: 27px;
   }
@@ -321,6 +348,11 @@ footer {
 <!-- HOME -->
 <section class="home" id="home">
   <div class="home-content">
+
+    <!-- PROFILE PICTURE -->
+    <div class="profile-picture">
+      <img src="profile.png" alt="Kishinev Engracial Profile Picture">
+    </div>
 
     <h3>WELCOME TO MY PERSONAL PORTFOLIO</h3>
 
@@ -461,13 +493,9 @@ footer {
   <div class="interests-container">
 
     <div class="interest">Watching Movies</div>
-
     <div class="interest">Doing Household Chores</div>
-
     <div class="interest">Listening to Music</div>
-
     <div class="interest">Exploring New Things</div>
-
     <div class="interest">Adventures</div>
 
   </div>
@@ -488,7 +516,7 @@ footer {
 
     <p>
       <strong>Email:</strong>
-      <a href="mailto: engracialkishinev@gmail.com">
+      <a href="mailto:engracialkishinev@gmail.com">
         engracialkishinev@gmail.com
       </a>
     </p>
@@ -508,5 +536,4 @@ footer {
 </footer>
 
 </body>
-      </html>
-      
+</html>
